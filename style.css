@@ -20,6 +20,7 @@ h2{
     background-color: #00296b;
     justify-content: space-between;
     padding: 8px 16px 8px 16px;
+    border-bottom: rgb(0 0 0 / 0.3) solid 2px;
 }
 
 .title{
@@ -43,20 +44,21 @@ li{
 }
 }
 
-.start{
-    background-color: black;
-}
+
 
 
 /* Body */
 
-.body{
+.body1{
     display: flex;
     background-color: #00296b;
     width: 100%;
     height: 16em;
 }
 
+.start, .learn{
+    background-color: black;
+}
 /* Footer */
 
 .footer{
