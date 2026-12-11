@@ -3,12 +3,18 @@
    
 }
 
-h1{
-    color: oklch(0.985 0 0);
 
+.click{
+    border: black solid 2px;
+    background-color: aqua;
+  
 }
 
-h2{
+.t1{
+    color: oklch(0.985 0 0);
+}
+
+.t2{
     color: oklch(0.87 0 0); 
 }
 
@@ -54,6 +60,9 @@ li{
     background-color: #00296b;
     width: 100%;
     height: 16em;
+    justify-content: end;
+    align-items:center;
+    flex-direction: column;
 }
 
 .start, .learn{
