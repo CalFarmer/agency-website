@@ -2,8 +2,10 @@
     margin: 0px;
    
 }
-
-
+.body1, .body2{
+    display: flex;
+   flex-direction: column;
+}
 .click{
     border: black solid 2px;
     background-color: aqua;
@@ -53,7 +55,7 @@ li{
 
 
 
-/* Body */
+/* Body1 */
 
 .body1{
     display: flex;
@@ -68,6 +70,32 @@ li{
 .start, .learn{
     background-color: black;
 }
+
+/* Body2 */
+
+.body2{
+    display: flex;
+    background-color: #00296b;
+    flex-direction: column;
+}
+
+.info{
+    margin: 2em;
+    display: flex;
+    flex-direction: row;
+    height: 8em;
+    justify-content: space-between;
+    background-color: aliceblue;
+}
+
+.block{
+    border: black solid 2px;
+    height: 4em;
+    width: 25%;
+    
+}
+
+
 /* Footer */
 
 .footer{
