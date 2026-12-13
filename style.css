@@ -77,17 +77,19 @@ li{
     justify-content: end;
     align-items:center;
     flex-direction: column;
+    margin-top: 16em;
     
 }
 
 .hero .text{
     font-weight: 900;
-    font-size: 3rem;
+    font-size: 4.5git em;
     color: #F1F7F5;
 }
 
 .hero .subtext{
     color: #E7F2EE;
+    font-size: 20px;
 }
 
 .book{
@@ -137,8 +139,8 @@ li{
 
 .block{
     border: black ridge 2px;
-    height: 4em;
     width: 25%;
+    height: fit-content;
     
 }
 
