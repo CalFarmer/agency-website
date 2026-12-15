@@ -1,2 +1,2 @@
 # agency-website
-A website for my digital marketing agency
+A website for a digital marketing agency. Showcases ads and gives details about services.
