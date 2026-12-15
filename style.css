@@ -157,7 +157,7 @@ li{
     backdrop-filter: blur(8px);
     border: 1px solid rgba(0, 0, 0, 0.2);
     flex-direction: column;
-    margin: 24px;
+    margin: 4em 6em;
     padding: 2em 2em 0em 2em;
     border-radius: 16px;
     
@@ -195,6 +195,31 @@ li{
     
 }
 
+/* How it works */
+#works{
+    
+
+    h2{
+        
+    }
+    .steps{
+
+    } 
+    .num{
+
+    }
+    .one{
+
+    }
+    .two {
+
+    }
+    .three{
+
+    }
+}
+
+
 /* Demo */
 
 .demo{
@@ -204,6 +229,7 @@ li{
 .ads{
 
 }
+
 
 /* Footer */
 
