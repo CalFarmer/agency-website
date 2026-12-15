@@ -79,21 +79,22 @@ li{
 /* Hero */
 
 .hero{
+    box-sizing: content-box;
     display: flex;
     height: 16rem;
     padding-left: 6em;
-    justify-content: end;
-    align-items: left;
+    justify-content: flex-end;
+    align-items: flex-start;
     flex-direction: column;
-    margin-top: 24em;
-    
+    margin-top: 8em;
+    min-height: fit-content;
 }
 
 .hero .text{
     font-weight: 900;
-    font-size: 4.5em;
+    font-size: 6em;
     color: #FFFFFF;
-    line-height: 1.5em;
+    line-height: 1;
     margin-bottom: 32px;
 }
 
@@ -103,17 +104,26 @@ li{
     max-width: 55%;
 }
 
-.book{
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    margin: 32px 0px;
+}
+.buttons .book, .learn{
     border-radius: 16px;
-    border: 2px groove #B34700;
-    background-color: #FF6600;
-    margin: 2rem 0px;
+    
     padding: 16px 32px;
-    font-size: 2rem;
+    font-size: 28px;
     width: fit-content;
     
     
 
+    
+}
+.book{
+    border: 2px solid #B34700;
+    background-color: #FF6600;
     a{
         color: #111827;
         text-decoration: none;
@@ -121,12 +131,24 @@ li{
         
     }
 }
-.book:hover{
-        
-        background-color: #FFA366;
+.book:hover{   
+    background-color: #B34700;     
+}
+
+.learn {
+    border: 2px solid #70747D;
+    background-color: #BCBEC3;
+    a{
+        color: #111827;
+        text-decoration: none;
+        font-weight: 600;
         
     }
+}
 
+.learn:hover{
+    background-color: #70747D; 
+}
 /* Body2 */
 
 .problem{
