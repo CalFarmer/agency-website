@@ -11,7 +11,7 @@ a{
 }
 
 body{
-    background: linear-gradient(110deg, #6B2B00, #070A10,  #6B6B6B);
+    background: radial-gradient(900px 600px at 0% 0%, rgba(255,107,0,0.35), transparent 60%), radial-gradient(700px 500px at 100% 55%, rgba(255,107,0,0.12), transparent 60%), #0C0E13;
     
 }
 
@@ -19,11 +19,7 @@ body{
     display: flex;
    flex-direction: column;
 }
-.click{
-    border: black solid 2px;
-    /* background-color: aqua; */
-  
-}
+
 
 
 
@@ -32,11 +28,11 @@ body{
 
 .navbar{
     display: flex;
-    background-color: rgba(255, 255, 255, 0.25);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
     justify-content: space-between;
-    padding: 16px 24px;
+    padding: 16px 6em;
     
     
     
@@ -48,7 +44,7 @@ body{
 }
 
 .title{
-    color: #111827;
+    color: #FFFFFF;
 }
 nav{
     display: flex;
@@ -67,7 +63,7 @@ ul{
 }
 
 li{
-    color: #070A10;
+    color: #FFFFFF;
     font-weight: 600;
     font-size: 20px;
 }
@@ -99,7 +95,7 @@ li{
 }
 
 .hero .subtext{
-    color: #B3B3B3;
+    color: #b8bcc6;
     font-size: 24px;
     max-width: 55%;
 }
@@ -113,8 +109,8 @@ li{
 .buttons .book, .learn{
     border-radius: 16px;
     
-    padding: 16px 32px;
-    font-size: 28px;
+    padding: 12px 16px;
+    font-size: 20px;
     width: fit-content;
     
     
@@ -122,10 +118,10 @@ li{
     
 }
 .book{
-    border: 2px solid #B34700;
+    
     background-color: #FF6600;
     a{
-        color: #111827;
+        color: #FFFFFF;
         text-decoration: none;
         font-weight: 600;
         
@@ -136,10 +132,10 @@ li{
 }
 
 .learn {
-    border: 2px solid #70747D;
-    background-color: #BCBEC3;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.05);
     a{
-        color: #111827;
+        color: #FFFFFF;
         text-decoration: none;
         font-weight: 600;
         
@@ -153,9 +149,6 @@ li{
 
 .problem{
     display: flex;
-    background-color: rgba(0, 0,0, 0.25);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(0, 0, 0, 0.2);
     flex-direction: column;
     margin: 4em 6em;
     padding: 2em 2em 0em 2em;
@@ -165,6 +158,9 @@ li{
 
 .problem .t1{
     color: #FFFFFF;
+    font-size: large;
+    font-weight: 700;
+
     
 }
 
@@ -172,7 +168,7 @@ li{
     color: #B3B3B3;
 }
 
-.info{
+.info{ /*  for fitting the blocks*/
     display: flex;
     flex-direction: row;
     height: 8em;
@@ -189,9 +185,12 @@ li{
     width: 25%;
     
     height: fit-content;
-    background-color: #FFFFFF;
-    
-    
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #B3B3B3;
+    h3{
+        color: #FFFFFF;
+    }
 }
 
 /* How it works */
