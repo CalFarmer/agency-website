@@ -153,17 +153,17 @@ li{
     margin: 4em 6em;
     
     border-radius: 16px;
+    h2{
+    color: #FFFFFF;
+    font-size: 50px;
+    line-height: 1.05;
+    font-weight: 900;
+    max-width: 800px;    
+    }
     
 }
 
 .problem .t1{
-    color: #FFFFFF;
-    font-size: 2.5em;
-    line-height: 1.05;
-    font-weight: 900;
-    max-width: 800px;
-    
-    
 }
 
 .problem .t2{
@@ -177,20 +177,22 @@ li{
 .info{ /*  for fitting the blocks*/
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
     height: 8em;
-    /* justify-content: space-between; */
-    /* background-color: #FFD4B8; */
     height: fit-content;
-    
-    gap: 2em;
+    flex: 1 1 0%;
+    gap: 1em;
+    flex-wrap: wrap;
 }
 
 .block{
     border-radius: 16px;
-    padding: 1em;
-    width: 25%;
+    padding: 2em;
     
+    width: 350px;
+    min-width: 150px;
     height: fit-content;
+    min-height: 200px;
     background: rgba(255,255,255,0.05);
     border: 1px solid rgba(255,255,255,0.1);
     color: #B3B3B3;
@@ -201,16 +203,47 @@ li{
 
 /* How it works */
 #works{
-    
+    margin: 0 6em;
 
     h2{
-        
+        color: #FFFFFF;
+        font-size: 50px;
+        line-height: 1.05;
+        font-weight: 900;
+        margin: 24px 0;
+    }
+    h3{
+        color: #FFFFFF;
+    }
+    .stepnum{
+        font-size: 50px;
+        line-height: 1.05;
+        font-weight: 900;
     }
     .steps{
-
+        display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 8em;
+    height: fit-content;
+    flex: 1 1 auto;
+    gap: 1em;
+    flex-wrap: wrap;
     } 
     .num{
-
+    border-radius: 16px;
+    padding: 2em;
+    
+    width: 350px;
+    min-width: 150px;
+    height: fit-content;
+    min-height: 200px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #B3B3B3;
+    h3{
+        color: #FFFFFF;
+    }
     }
     .one{
 
