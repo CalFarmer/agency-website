@@ -169,6 +169,7 @@ li{
 }
 
 .info{ /*  for fitting the blocks*/
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -193,8 +194,13 @@ li{
     h3{
         color: #FFFFFF;
     }
+    
 }
-
+.block:hover {
+    transform: scale(1.08);
+    transition-duration: 0.4s;
+    transition-property:
+    }
 /* How it works */
 #works{
     margin: 0 6em;
@@ -268,7 +274,7 @@ li{
     margin: 6em;
     display: flex;
     color:#b8bcc6;
-    height: 12em;
+    
     justify-content: space-between;
     align-items: flex-end;
     
