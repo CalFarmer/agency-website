@@ -1,5 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
 
+:root{
+    --side-margin: 15em;
+    /* var(--side-margin) */
+    @media (width <= 400px) {
+        --side-margin: 1em;
+    }
+
+
+}
 *{
     margin: 0px;
     font-family: "Schibsted Grotesk", sans-serif;
@@ -37,15 +46,8 @@ body{
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.15);
     justify-content: space-between;
-<<<<<<< HEAD
     padding: 16px var(--side-margin);
-    overflow: hidden;
-=======
-    padding: 16px 6em;
-    
->>>>>>> parent of be26fdd (Make side margine and hero responsive)
-    
-    
+
     position: sticky;
     top: 0px;
     z-index: 1000;
@@ -57,20 +59,19 @@ body{
     color: #FFFFFF;
 }
 
-.dropdown{
-    float: left;
-    overflow: hidden;
-    float: left;
-    align-items: center;
+.navlinks{
     display: flex;
     flex-direction: row;
-    gap: 16px;
-    list-style-type: none;
+    gap: 1em;
+    align-items: center;
+    
     :hover{
         text-decoration: underline;
         text-underline-offset: 8px;
     }
-
+    @media (width <= 400px) {
+        visibility: hidden;
+    }
 
 a{
     color: #FFFFFF;
@@ -78,20 +79,8 @@ a{
     font-size: 20px;
 }
 }
-.dropdown .dropbtn {
-  font-size: 16px;
-  border: none;
-  outline: none;
-  color: white;
-  padding: 14px 16px;
-  background-color: inherit;
-  font-family: inherit; /* Important for vertical align on mobile phones */
-  margin: 0; /* Important for vertical align on mobile phones */
-}
 
-.navbar a:hover, .dropdown:hover .dropbtn {
-  /* for when dropdown is down */
-}
+
 
 .dropdown-content {
   display: none;
@@ -125,12 +114,13 @@ a{
     box-sizing: content-box;
     display: flex;
     height: 16rem;
-    padding-left: 6em;
+    padding: calc(var(--side-margin)/3) 0 0 var(--side-margin);
     justify-content: flex-end;
     align-items: flex-start;
     flex-direction: column;
     margin-top: 8em;
     min-height: fit-content;
+    
 }
 
 .hero .text{
@@ -139,12 +129,18 @@ a{
     color: #FFFFFF;
     line-height: 1;
     margin-bottom: 32px;
+    @media (width <= 400px) {
+        font-size: 4em;
+    }
 }
 
 .hero .subtext{
     color: #b8bcc6;
     font-size: 24px;
     max-width: 55%;
+    @media (width <= 400px) {
+        max-width: 75%;
+    }
 }
 
 .buttons{
@@ -187,7 +183,7 @@ a{
 #problem{
     display: flex;
     flex-direction: column;
-    margin: 4em 6em;
+    margin: 4em var(--side-margin);
     
     border-radius: 16px;
     h2{
@@ -245,7 +241,7 @@ a{
     }
 /* How it works */
 #works{
-    margin: 0 6em;
+    margin: 0 var(--side-margin);
 
     h2{
         color: #FFFFFF;
@@ -309,7 +305,7 @@ a{
 /* Footer */
 
 #footer{
-    margin: 6em;
+    margin: var(--side-margin);
     display: flex;
     color:#b8bcc6;
     
