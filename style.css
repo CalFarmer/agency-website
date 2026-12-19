@@ -1,5 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap');
 
+:root{
+    --side-margin: 15em;
+    /* var(--side-margin) */
+    @media (width <= 400px) {
+        --side-margin: 1em;
+    }
+
+
+}
 *{
     margin: 0px;
     font-family: "Schibsted Grotesk", sans-serif;
@@ -37,7 +46,7 @@ body{
     backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(0, 0, 0, 0.15);
     justify-content: space-between;
-    padding: 16px 6em;
+    padding: 16px var(--side-margin);
     
     
     
@@ -83,12 +92,13 @@ li{
     box-sizing: content-box;
     display: flex;
     height: 16rem;
-    padding-left: 6em;
+    padding: calc(var(--side-margin)/3) 0 0 var(--side-margin);
     justify-content: flex-end;
     align-items: flex-start;
     flex-direction: column;
     margin-top: 8em;
     min-height: fit-content;
+    
 }
 
 .hero .text{
@@ -97,12 +107,18 @@ li{
     color: #FFFFFF;
     line-height: 1;
     margin-bottom: 32px;
+    @media (width <= 400px) {
+        font-size: 4em;
+    }
 }
 
 .hero .subtext{
     color: #b8bcc6;
     font-size: 24px;
     max-width: 55%;
+    @media (width <= 400px) {
+        max-width: 75%;
+    }
 }
 
 .buttons{
@@ -145,7 +161,7 @@ li{
 #problem{
     display: flex;
     flex-direction: column;
-    margin: 4em 6em;
+    margin: 4em var(--side-margin);
     
     border-radius: 16px;
     h2{
@@ -203,7 +219,7 @@ li{
     }
 /* How it works */
 #works{
-    margin: 0 6em;
+    margin: 0 var(--side-margin);
 
     h2{
         color: #FFFFFF;
@@ -267,7 +283,7 @@ li{
 /* Footer */
 
 #footer{
-    margin: 6em;
+    margin: var(--side-margin);
     display: flex;
     color:#b8bcc6;
     
